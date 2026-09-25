@@ -40,7 +40,7 @@ Per-platform answers to "when does a taken username become available again?" - w
 Fetch the raw JSON directly:
 
 ```js
-const res = await fetch('https://raw.githubusercontent.com/ArvaNet/username-rules/master/data/username-rules.json');
+const res = await fetch('https://raw.githubusercontent.com/NameSniperPro/username-rules/master/data/username-rules.json');
 const { platforms } = await res.json();
 
 const ig = platforms.find(p => p.platform === 'instagram');
